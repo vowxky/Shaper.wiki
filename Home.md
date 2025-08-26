@@ -52,3 +52,27 @@ dependencies {
 | Fabric  | shaper-fabric      | modImplementation                  |
 | Quilt   | shaper-quilt       | modImplementation                  |
 | Forge   | shaper-forge       | implementation fg.deobf(...)       |
+
+## 🔹 File placement (JSON Hitboxes)
+
+Place your JSON files under the **data namespace**:
+
+```
+src/main/resources/data/shaper/<name>.json
+```
+
+Example:
+```
+src/main/resources/data/shaper/table.json       -> ShaperAPI.get("table")
+src/main/resources/data/shaper/chairs/leg.json -> ShaperAPI.get("chairs/leg")
+```
+
+---
+
+## 🔹 Notes
+
+- Coordinates inside JSONs are in **block-local space (0.0 – 1.0)**.  
+- After reloading resources (**F3+T**), shapes are automatically picked up.  
+- If no JSON is found, `ShaperAPI.get(...)` returns `Shapes.empty()`.  
+
+---
