@@ -34,10 +34,6 @@ dependencies {
 
 ### C) Forge (ForgeGradle)
 ```gradle
-repositories {
-    maven { url 'https://jitpack.io' }
-}
-
 dependencies {
     implementation fg.deobf("com.github.vowxky.Shaper:shaper-forge:1.0.0-1.20.1")
 }
